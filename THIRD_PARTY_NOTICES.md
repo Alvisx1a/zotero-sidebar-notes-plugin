@@ -7,4 +7,4 @@ This project bundles the following open-source components inside `content/editor
 - **Mantine** (`@mantine/core`, `@mantine/hooks` 8.x) — MIT — https://github.com/mantinedev/mantine
 - **Tiptap / ProseMirror** packages — MIT — https://github.com/ueberdosis/tiptap / https://github.com/ProseMirror
 
-The exact dependency versions and license metadata are recorded in `editor-src/package-lock.json` and in each package's `node_modules/<package>/package.json` (or `LICENSE` file) in the build environment. BlockNote's MPL-2.0 source is available at the repository above.
+The license texts of the main bundled packages are included in the `licenses/` directory. The exact dependency versions and license metadata are recorded in `editor-src/package-lock.json` and in each package's metadata. BlockNote's MPL-2.0 source is available at the repository above.

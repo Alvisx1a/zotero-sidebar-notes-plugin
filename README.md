@@ -68,4 +68,22 @@ python build.py
 
 ## 第三方组件
 
-本插件离线打包了开源组件，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。插件自身业务代码位于 `content/cornell.js`、`bootstrap.js` 与 `editor-src/src/`。
+本插件离线打包了开源组件，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 `licenses/` 目录。插件自身业务代码位于 `content/cornell.js`、`bootstrap.js` 与 `editor-src/src/`。
+
+## 许可证
+
+- 插件自身代码（`content/cornell.js`、`bootstrap.js`、`editor-src/src/` 等）采用 **MIT License**，见 [LICENSE](LICENSE)。
+- 编辑器界面打包的第三方开源组件遵循各自许可证（BlockNote 为 MPL-2.0，React、Mantine 等为 MIT），原始许可证全文见 `licenses/`，来源与版本见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 及 `editor-src/package-lock.json`。
+
+## 免责声明
+
+- 本插件是个人开发的非官方项目，与 Zotero 官方、BlockNote 官方、Mantine 官方及其关联方**没有任何隶属、合作或背书关系**；文中提及的产品名称仅用于说明兼容性。
+- 插件按 **“现状（AS IS）”** 提供，不附带任何明示或默示的担保。虽然已做隔离自测，但任何软件都可能存在缺陷，使用前请自行备份笔记文件与配置，因使用本插件造成的数据丢失或其他损失由使用者自行承担（法律不允许排除的责任除外）。
+- 在升级或重装插件前，请先备份 Zotero 数据目录下的 `cornell-notes` 文件夹以及你自己的文献库。
+
+## 隐私声明
+
+- 本插件**纯本地运行**：不联网、不收集、不上传你的笔记、PDF 内容、批注或使用数据，也不调用任何 AI 服务。
+- 笔记保存在你本机 Zotero 数据目录的 `cornell-notes/<附件key>.json` 中。
+- “导出”生成的 Word 文档只写入你选择的本地文件夹，或在本机保存为 Zotero 参考文献条目下的子附件；不会发送到网络。
+- 插件打包的编辑器脚本（BlockNote/React 等）已随插件离线安装，不加载远程脚本或远程字体。
