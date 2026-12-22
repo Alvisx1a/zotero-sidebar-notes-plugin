@@ -1,0 +1,58 @@
+html, body { margin: 0; padding: 0; height: 100%; background: transparent !important; color: var(--cq-fg, #202124); }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; font-size: 15px; line-height: 1.75; overflow: hidden; }
+#root, .cq-bn-root { height: 100%; }
+.cq-bn-root { overflow-y: auto; scrollbar-width: thin; }
+.cq-bn-root .bn-container { min-height: 100%; height: auto; background: transparent !important; color: var(--cq-fg, #202124); }
+.cq-bn-root .mantine-BlockNoteView-root, .cq-bn-root .bn-root { background: transparent !important; }
+.cq-bn-root .bn-editor {
+  min-height: calc(100vh - 20px) !important;
+  padding: 16px 18px 100px 46px !important;
+  background: transparent !important;
+  color: var(--cq-fg, #202124) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.75 !important;
+  caret-color: var(--cq-fg, #202124);
+  outline: none !important;
+}
+.cq-bn-root .bn-block-outer { line-height: 1.75; }
+.cq-bn-root .bn-block-content { padding-top: 2px; padding-bottom: 2px; }
+.cq-bn-root .bn-inline-content { line-height: 1.75; }
+.cq-bn-root .bn-default-styles { font-size: 15px; line-height: 1.75; }
+.cq-bn-root .bn-side-menu { color: var(--cq-muted, #888); }
+.cq-bn-root .bn-side-menu button { color: var(--cq-muted, #888) !important; opacity: .65; }
+.cq-bn-root .bn-side-menu button:hover { opacity: 1; background: var(--cq-hover, rgba(0,0,0,.06)) !important; }
+.cq-bn-root .ProseMirror { outline: none !important; }
+/* 自定义引用卡片 */
+.cq-bn-quote { display: block; width: 100%; margin: 4px 0 6px; user-select: text; }
+.cq-bn-blockquote {
+  margin: 0; padding: 10px 12px;
+  border-left: 3px solid var(--cq-quote-bar, #f2c200);
+  background: var(--cq-hover, rgba(0,0,0,.045));
+  border-radius: 0 6px 6px 0;
+  font-size: 14px; line-height: 1.75; white-space: pre-wrap; word-break: break-word;
+  color: var(--cq-fg, #202124);
+}
+.cq-bn-comment {
+  margin: 8px 2px 0; padding: 0; font-size: 14px; line-height: 1.7;
+  white-space: pre-wrap; word-break: break-word; color: var(--cq-fg, #202124);
+}
+.cq-bn-linkline {
+  display: flex; align-items: center; gap: 10px;
+  margin: 7px 2px 2px; font-size: 12.5px; line-height: 1.6;
+}
+.cq-bn-linkline a { color: var(--cq-accent, #4072e5) !important; text-decoration: none !important; cursor: pointer; }
+.cq-bn-linkline a:hover { text-decoration: underline !important; }
+.cq-bn-remove {
+  border: none; background: transparent; color: var(--cq-muted, #888);
+  font-size: 16px; line-height: 1; padding: 2px 6px; margin-left: 2px; border-radius: 4px; cursor: pointer;
+}
+.cq-bn-remove:hover { background: var(--cq-hover, rgba(0,0,0,.07)); color: var(--cq-fg, #202124); }
+/* 左侧注释拖入时的蓝色落点线 */
+.cq-bn-dropline {
+  position: fixed; height: 3px; background: var(--cq-accent, #4072e5); border-radius: 2px;
+  z-index: 99999; pointer-events: none; box-shadow: 0 0 0 1px rgba(255,255,255,.65); display: none;
+}
+/* 深色主题基础 */
+html.cq-dark .cq-bn-root { color-scheme: dark; }
+.cq-dark .cq-bn-root .bn-editor { color: var(--cq-fg, #e6e6e6) !important; }

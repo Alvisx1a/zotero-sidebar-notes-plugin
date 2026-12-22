@@ -1,0 +1,12 @@
+# dependencies and local build output
+editor-src/node_modules/
+editor-src/.cache/
+*.log
+
+# local backups / user data must never be committed
+backup*/
+*.bak
+*.tmp
+*.json.tmp
+SCWPRBET*
+cornell-notes/
